@@ -68,7 +68,10 @@ For
 the \code{print}-method of \code{lm_betaselect}
 or \code{glm_betaselect}
 objects, this will be passed to
-other methods.}
+other methods. Since 0.2.4.2, this
+can also be the output of \code{\link[lmhelprs:many_lm]{lmhelprs::many_lm()}}.
+\code{\link[=lm_betaselect]{lm_betaselect()}} will be called for
+each model in the output.}
 
 \item{to_standardize}{A string vector,
 which should be the names of the
@@ -174,6 +177,11 @@ returns an object of the class
 in structure to the output of
 \code{\link[stats:lm]{stats::lm()}} and \code{\link[stats:glm]{stats::glm()}},
 with additional information stored.
+Since 0.2.4.2, if \code{\link[=lm_betaselect]{lm_betaselect()}}
+is called on the output of \code{\link[lmhelprs:many_lm]{lmhelprs::many_lm()}},
+then the output is also of the same
+class, with each model updated by
+\code{\link[=lm_betaselect]{lm_betaselect()}}.
 
 The function \code{\link[=raw_output]{raw_output()}} returns
 an object of the class \code{lm} or

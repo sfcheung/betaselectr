@@ -17,7 +17,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/sfcheung/betaselectr/blob/main/inst/CITATION)
+[`inst/CITATION`](https://github.com/sfcheung/betaselectr/blob/v0.2.5/inst/CITATION)
 
 Sun Rw, Chang F, Yang W, Cheung SF, Cheung S (2026). “betaselectr:
 Selective (and proper) standardization in structural equation models.”

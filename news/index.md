@@ -1,6 +1,6 @@
 # Changelog
 
-## betaselectr 0.2.4.2
+## betaselectr 0.2.5
 
 ### Improvement
 

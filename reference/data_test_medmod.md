@@ -50,7 +50,7 @@ dv ~ med + iv + cov1 + cov2
 fit <- sem(mod,
            data_test_medmod)
 summary(fit)
-#> lavaan 0.7-3 ended normally after 1 iteration
+#> lavaan 0.7-4 ended normally after 1 iteration
 #> 
 #>   Estimator                                         ML
 #>   Optimization method                           NLMINB

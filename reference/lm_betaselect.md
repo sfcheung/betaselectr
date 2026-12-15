@@ -67,7 +67,10 @@ raw_output(x)
   [`glm()`](https://rdrr.io/r/stats/glm.html), but it must be the only
   argument for `...`, and its call will be retrieved. For the
   `print`-method of `lm_betaselect` or `glm_betaselect` objects, this
-  will be passed to other methods.
+  will be passed to other methods. Since 0.2.4.2, this can also be the
+  output of
+  [`lmhelprs::many_lm()`](https://sfcheung.github.io/lmhelprs/reference/many_lm.html).
+  `lm_betaselect()` will be called for each model in the output.
 
 - to_standardize:
 
@@ -165,7 +168,11 @@ The function `lm_betaselect()` returns an object of the class
 the class `glm_betaselect`. They are similar in structure to the output
 of [`stats::lm()`](https://rdrr.io/r/stats/lm.html) and
 [`stats::glm()`](https://rdrr.io/r/stats/glm.html), with additional
-information stored.
+information stored. Since 0.2.4.2, if `lm_betaselect()` is called on the
+output of
+[`lmhelprs::many_lm()`](https://sfcheung.github.io/lmhelprs/reference/many_lm.html),
+then the output is also of the same class, with each model updated by
+`lm_betaselect()`.
 
 The function `raw_output()` returns an object of the class `lm` or
 `glm`, which are the results of fitting the model to the data by

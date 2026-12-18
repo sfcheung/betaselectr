@@ -2,6 +2,8 @@
 
 ## betaselectr 0.2.5
 
+CRAN release: 2026-12-15
+
 ### Improvement
 
 - Updated
